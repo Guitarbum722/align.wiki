@@ -1,3 +1,5 @@
+### CLI Usage Examples
+
 ```
 Usage: align [-h] [-f] [-o] [-q] [-s] [-d] [-a] [-c] [-i] [-p]
 Options:
